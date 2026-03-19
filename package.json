@@ -1,0 +1,14 @@
+{
+  "name": "agenda3",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "initdb": "node initDB.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^5.0.2"
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda3 - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>Agenda3</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="active">Inicio</a></li>
+                <li><a href="#">Mis Anotaciones</a></li>
+                <li><a href="#" id="nueva-anotacion">Nueva Anotación</a></li>
+                <li><a href="#" id="cerrar-sesion">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <main class="contenido">
+        <section class="anotaciones">
+            <h2>Mis Anotaciones</h2>
+            <div class="grid-anotaciones" id="grid-anotaciones"></div>
+        </section>
+    </main>
+    <div class="modal" id="modal-anotacion">
+        <div class="modal-content">
+            <h2 id="titulo-modal">Nueva Anotación</h2>
+            <form id="formulario-anotacion">
+                <input type="text" id="titulo" placeholder="Título">
+                <textarea id="contenido" placeholder="Contenido"></textarea>
+                <button type="submit" id="guardar-anotacion">Guardar</button>
+                <button type="button" id="cancelar-anotacion">Cancelar</button>
+            </form>
+        </div>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
